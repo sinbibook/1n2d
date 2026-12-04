@@ -447,14 +447,14 @@ class HeaderFooterMapper extends BaseDataMapper {
 
     /**
      * 농어촌민박사업자 이미지 매핑 (로고 아래, 전화번호 위)
-     * customFields.footer.ruralStayMarks (최대 두 장, 단일 ruralStayMark 호환) → [data-footer-rural-stay-mark]
+     * customFields.footer.ruralStayMarks (최대 세 장, 단일 ruralStayMark 호환) → [data-footer-rural-stay-mark]
      * 이미지가 있을 때만 노출하고, 없으면 숨겨 기존 푸터와 같다.
      * 프리뷰는 같은 페이지에서 다시 매핑하므로 매번 표시 상태를 되돌린다.
      */
     mapRuralStayMark() {
         const footer = this.safeGet(this.data, 'homepage.customFields.footer') || {};
         const marks = Array.isArray(footer.ruralStayMarks)
-            ? footer.ruralStayMarks.slice(0, 2)
+            ? footer.ruralStayMarks.slice(0, 3)
             : [footer.ruralStayMark];
         const count = marks.filter(mark => mark && mark.url).length;
 
@@ -464,8 +464,8 @@ class HeaderFooterMapper extends BaseDataMapper {
                 const mark = marks[index];
                 const url = mark && mark.url ? String(mark.url) : '';
                 img.style.display = url ? 'inline-block' : 'none';
-                img.style.maxWidth = count > 1 ? 'calc((100% - 12px) / 2)' : '';
-                img.style.marginLeft = index && url && marks[0] && marks[0].url ? '12px' : '';
+                img.style.maxWidth = count > 1 ? 'calc((100% - ' + 12 * (count - 1) + 'px) / ' + count + ')' : '';
+                img.style.marginLeft = url && marks.slice(0, index).some(function (prev) { return prev && prev.url; }) ? '12px' : '';
                 if (!url) {
                     img.removeAttribute('src');
                     return;
