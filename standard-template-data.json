@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.120.0",
-    "generatedAt": "2026-12-07T08:05:14.511632036Z",
+    "version": "1.121.0",
+    "generatedAt": "2026-12-07T09:02:23.459510936Z",
     "templateType": "full_banner_accordion",
     "propertyId": "849d159f-fa84-412d-ab12-19ffb2ae06d9",
     "homepageId": "69d6ee66-68e7-4519-a8d5-8834bbabed7b"
@@ -74,56 +74,40 @@
     },
     "facilities": [
       {
-        "id": "e3273f22-68e0-44bf-937d-84af0db386e7",
-        "name": "공용 바베큐장",
-        "description": "공용 바베큐장에서 바비큐 파티를 즐겨보세요!",
-        "usageGuide": "[공용바베큐]\n- 아름다운 동해바다를 배경으로 한 아늑하고 낭만적인 바베큐 파티를 즐겨보세요.\n- 이용 비용(숯+석쇠) : 2인 기준 20,000원 현장결제\n※ 인원 추가 시 1인당 5,000원 추가비용 발생\n- 공용 바베큐 이용 객실: 바다A201, A202, A203, 설악A103, A106, 설악B206, B304, B305, B306, 패밀리A102, B205 ",
+        "id": "01a24f8e-ec03-757e-b1cf-5f4e2201c372",
+        "name": "공용바베큐",
+        "description": "",
+        "usageGuide": "- 아름다운 동해바다를 배경으로 한 아늑하고 낭만적인 바베큐 파티를 즐겨보세요.\n- 공용 바베큐 이용 객실: 바다A201, A202, A203, 설악A103, A106, 설악B206, B304, B305, B306, 패밀리A102, B205 \n- 이용 비용(숯+석쇠) : 2인 기준 20,000원 현장결제\n※ 인원 추가 시 1인당 5,000원 추가비용 발생\n- 이용 시간: ~22:30\n※ 바베큐장 개인 화기 반입 금지 입니다.",
         "displayOrder": 0,
         "images": [
           {
-            "id": "485cde77-028a-4fb7-9873-ba78ec28277d",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/e3273f22-68e0-44bf-937d-84af0db386e7/main/1769665743513-dfnztj3z5nh.jpg",
+            "id": "01a24fbc-29dd-73ca-a4b3-d804d9418024",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a24f8e-ec03-757e-b1cf-5f4e2201c372/main/1796634060689-5thuaixha7.jpg",
             "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "34de3c87-f46a-4886-a4df-7ca407d60a85",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/e3273f22-68e0-44bf-937d-84af0db386e7/main/1770631784077-khh6hz2pta9.jpg",
+            "id": "01a24fbc-2c42-73d6-abd7-56e63700a5b1",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a24f8e-ec03-757e-b1cf-5f4e2201c372/main/1796634060693-audukgqp3e.jpg",
             "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "771a3f6d-8e88-4ab9-8691-e8b94d3afbe8",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/e3273f22-68e0-44bf-937d-84af0db386e7/main/1769569480755-0bpyi08moryt.jpg",
+            "id": "01a24fbc-2d61-7ce9-a881-6b722077b924",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a24f8e-ec03-757e-b1cf-5f4e2201c372/main/1796634060702-1rl4fyzpoa.jpg",
             "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "b8fe5397-403e-4c7e-9021-37ef56e22b42",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/e3273f22-68e0-44bf-937d-84af0db386e7/main/1769569480755-2bnyybzi3x5.jpg",
+            "id": "01a24fbc-2d62-711d-8800-99d4800f29b5",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a24f8e-ec03-757e-b1cf-5f4e2201c372/main/1796634060696-pdmbctouwj.jpg",
             "sortOrder": 3,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "5e59eed3-0acb-4410-b7d5-12cfaa20f50f",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/e3273f22-68e0-44bf-937d-84af0db386e7/main/1769569480755-usgc7qg2d7.jpg",
-            "sortOrder": 4,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "4505797b-79fc-4f4a-918e-538832998f57",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/e3273f22-68e0-44bf-937d-84af0db386e7/main/1769569480756-w0cmrqtj49e.jpg",
-            "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -131,88 +115,40 @@
         ]
       },
       {
-        "id": "7af14405-32d5-4f57-9df5-7eab0e32b02e",
-        "name": "개별바베큐 (일부 객실)",
-        "description": "바다C401, 바다S403 객실은 개별 테라스에서 숯&그릴 바비큐를 즐기실 수 있으며, \n바다B301, B302, B303객실은 객실 내에서 자이글 바비큐 파티를 즐길 수 있습니다.",
-        "usageGuide": "[개별바베큐]\n- 바다B301, B302, B303객실 : 개별테라스 자이글 이용\n- 바다C401, S403객실 : 개별 숯불 바베큐 또는 휴대용 가스버너 이용\n※ 위 객실 이외는 객실 테라스 바베큐가 불가, 야외 공동 바베큐장 이용\n- 자이글 이용 비용 : 2인 기준 20,000원 현장결제\n- 숯불 이용 비용 : 2인 기준 20,000원 현장결제\n- 휴대용 가스버너 이용 비용 : 2인 기준 20,000원 현장결제\n※ 인원 추가 시 1인당 5,000원 추가비용 발생\n- 이용 시간 : 22:30까지 ",
+        "id": "01a24f8e-ec02-7c9c-8f33-c3ed6982ddfe",
+        "name": "개별바베큐",
+        "description": "",
+        "usageGuide": "- 바다B301, B302, B303객실 : 개별테라스 자이글 이용\n- 바다C401, S403객실 : 개별 숯불 바베큐\n※ 위 객실 이외는 객실 테라스 바베큐가 불가, 야외 공동 바베큐장 이용\n- 자이글 이용 비용 : 2인 기준 20,000원 현장결제\n- 숯불/그릴 이용 비용 : 2인 기준 20,000원 현장결제\n※ 인원 추가 시 1인당 5,000원 추가비용 발생\n- 이용 시간: ~22:30\n※ 바베큐장 개인 화기 반입 금지 입니다.",
         "displayOrder": 1,
         "images": [
           {
-            "id": "95d7048c-f22b-4766-9c73-20028ff364ef",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/7af14405-32d5-4f57-9df5-7eab0e32b02e/main/1782725866253-ntcb7an89u.jpg",
+            "id": "01a24fbc-8593-735c-bbc9-a284e265a809",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a24f8e-ec02-7c9c-8f33-c3ed6982ddfe/main/1796634084372-wg831o1jov.jpg",
             "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "b9966ff5-d2ae-415f-91da-b3fd6e80daa3",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/7af14405-32d5-4f57-9df5-7eab0e32b02e/main/1769569787451-c43am5dnhnq.jpg",
+            "id": "01a24fbc-8596-7053-b260-e05e2a6d4ee4",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a24f8e-ec02-7c9c-8f33-c3ed6982ddfe/main/1796634084371-y2iuodfh9d.jpg",
             "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "e106541b-1d08-4c4d-8f15-1373e0938fb6",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/7af14405-32d5-4f57-9df5-7eab0e32b02e/main/1782725866291-2cu2p6cvnh.jpg",
+            "id": "01a24fbc-85a8-7c12-b591-a62ff40b6068",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a24f8e-ec02-7c9c-8f33-c3ed6982ddfe/main/1796634084372-ajixtv2lqp.jpg",
             "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "9fd3eac3-7a8b-4474-93e2-e6b3d4df1dc6",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/7af14405-32d5-4f57-9df5-7eab0e32b02e/main/1782725866290-qvobjta0wn.jpg",
+            "id": "01a24fbc-8599-7abe-a5e0-c05ef1b2c6d1",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a24f8e-ec02-7c9c-8f33-c3ed6982ddfe/main/1796634084376-mk5rvjc7nj.jpg",
             "sortOrder": 3,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "2d1c5c17-d296-4da5-82c7-5425646cc35c",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/7af14405-32d5-4f57-9df5-7eab0e32b02e/main/1769569482433-w4qeu4jgmh.jpg",
-            "sortOrder": 4,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "3811eb74-860d-4055-bf04-92d9363aa06a",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/7af14405-32d5-4f57-9df5-7eab0e32b02e/main/1769569482433-k55852uu67d.jpg",
-            "sortOrder": 4,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "350887be-9739-41b1-84aa-1ef8d021ab1e",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/7af14405-32d5-4f57-9df5-7eab0e32b02e/main/1769569482433-soobs6tsmpa.jpg",
-            "sortOrder": 5,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "87c5fef5-f67d-4210-a8b4-de3889b70017",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/7af14405-32d5-4f57-9df5-7eab0e32b02e/main/1769569787451-r40gcezwyz.jpg",
-            "sortOrder": 5,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "53c6de92-f53f-4187-82c3-2cf6e1a4c830",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/7af14405-32d5-4f57-9df5-7eab0e32b02e/main/1769569482433-dzc3megpmtv.jpg",
-            "sortOrder": 6,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "9b0beac8-7415-4ec3-ab72-f334ed6ff465",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/7af14405-32d5-4f57-9df5-7eab0e32b02e/main/1769569482433-cr7m7rn28r.jpg",
-            "sortOrder": 7,
             "description": "",
             "isSelected": true,
             "blockId": null
