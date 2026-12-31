@@ -720,6 +720,11 @@ class HeaderFooterMapper extends BaseDataMapper {
             return;
         }
 
+        // 우측 하단 예약하기 · 상담하기 (js/trip-float-buttons.js, 전 template-* 공통)
+        if (window.TripFloatButtons) {
+            window.TripFloatButtons.render(this.data.property || {});
+        }
+
         // 동시에 실행
         await Promise.all([
             this.mapHeader(),
