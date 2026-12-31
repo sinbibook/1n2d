@@ -129,12 +129,6 @@
                     }
                 }
 
-                // Also append floating buttons if they exist
-                const floatingButtons = temp.querySelector('.floating-buttons');
-                if (floatingButtons) {
-                    document.body.appendChild(floatingButtons);
-                }
-
                 // Load footer JavaScript if exists
                 const script = document.createElement('script');
                 script.src = 'js/common/footer.js';
